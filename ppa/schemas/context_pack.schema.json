@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "identity": {"type": "object"},
+    "active_projects": {"type": "array"},
+    "recent_decisions": {"type": "array"},
+    "relevant_memories": {"type": "array"}
+  }
+}

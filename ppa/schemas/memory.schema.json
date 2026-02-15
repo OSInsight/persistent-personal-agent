@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "type": {"type": "string"},
+    "content": {"type": "string"},
+    "confidence": {"type": "number"},
+    "source": {"type": "string"},
+    "created_at": {"type": "string"}
+  },
+  "required": ["type", "content"]
+}

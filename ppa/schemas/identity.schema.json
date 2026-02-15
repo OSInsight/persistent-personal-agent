@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "goals": { "type": "array", "items": { "type": "string" } },
+    "principles": { "type": "array", "items": { "type": "string" } },
+    "working_style": { "type": "array", "items": { "type": "string" } },
+    "updated_at": { "type": "string" }
+  },
+  "required": ["goals"]
+}

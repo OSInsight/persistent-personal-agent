@@ -1,0 +1,5 @@
+version: "0.1"
+data_dir: data
+session_archive_dir: data/sessions
+recent_decisions_limit: 5
+relevant_memories_limit: 15

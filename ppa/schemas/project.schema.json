@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {"type": "string"},
+    "domain": {"type": "string"},
+    "status": {"type": "string"},
+    "hypotheses": {"type": "array", "items": {"type": "string"}},
+    "decisions": {"type": "array", "items": {"type": "string"}}
+  },
+  "required": ["id", "domain"]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "context": {"type": "string"},
+    "choice": {"type": "string"},
+    "reasoning": {"type": "string"},
+    "timestamp": {"type": "string"},
+    "projects": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  }
+}

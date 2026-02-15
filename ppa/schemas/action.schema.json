@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {"type": "string"},
+    "type": {"type": "string"},
+    "payload": {"type": "object"},
+    "priority": {"type": "string", "enum": ["low", "medium", "high"]},
+    "created_at": {"type": "string"}
+  },
+  "required": ["id", "type"]
+}
